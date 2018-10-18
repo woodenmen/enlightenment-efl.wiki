@@ -5,3 +5,26 @@ efl_debug使用方法：
 执行 efl_debug evlogon XXX max_time 保存evlog日志，存放于
 /data/misc/efl/下（max_time控制evlog输出量）
 执行efl_debug evlogoff XXX 关闭evlog打印
+
+
+
+#include "utils/Log.h"
+
+efl编译过程：
+1、执行命令 aclocal 用configure.ac生成aclocal.m4
+2、执行命令 automake 用Makefile.am生成Makefile.in(首次需要增加参数--add-missing)
+3、执行命令 autoheader 用configure.ac生成config.h.in脚本
+4、执行命令 autoconf 用configure.ac生成configure脚本
+5、执行命令 ./configure 用Makefile.in和config.h.in生成最终Makefile
+
+grep -rns "\!dev" . 
+
+
+automake -a 
+
+./configure --prefix="${SYSROOT}/usr" --host=aarch64-linux-android CFLAGS="--sysroot $SYSROOT"
+
+想知道这个依赖库在哪里，可以在Tizen项目根目录执行如下命令来找一下
+
+find -name "*.spec" | xargs grep "Name:" | grep "XXXX"
+
