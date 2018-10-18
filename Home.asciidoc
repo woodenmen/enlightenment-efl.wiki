@@ -1,0 +1,7 @@
+Welcome to the enlightenment-efl wiki!
+efl_debug使用方法：
+先运行efl_debugd
+再查看enlightenment进程号XXX
+执行 efl_debug evlogon XXX max_time 保存evlog日志，存放于
+/data/misc/efl/下（max_time控制evlog输出量）
+执行efl_debug evlogoff XXX 关闭evlog打印
