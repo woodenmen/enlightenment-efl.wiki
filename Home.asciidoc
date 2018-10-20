@@ -27,4 +27,6 @@ automake -a
 想知道这个依赖库在哪里，可以在Tizen项目根目录执行如下命令来找一下
 
 find -name "*.spec" | xargs grep "Name:" | grep "XXXX"
-
+	
+libuv之介绍
+https://blog.csdn.net/linuxandroidwince/article/details/72297630
