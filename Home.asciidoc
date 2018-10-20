@@ -30,3 +30,31 @@ find -name "*.spec" | xargs grep "Name:" | grep "XXXX"
 	
 libuv之介绍
 https://blog.csdn.net/linuxandroidwince/article/details/72297630
+TDM
+https://wiki.tizen.org/TDM#Display_Capability
+TBM
+https://wiki.tizen.org/TBM
+https://developer.tizen.org/zh-hans/development/guides/native-application/user-interface/efl?langswitch=zh-hans
+
+http://www.cnblogs.com/samchen2009/p/3367496.html
+GBS支持的维护模式
+https://source.tizen.org/zh-hans/documentation/reference/git-build-system/maintenance-models-supported-gbs?langredirect=1
+Wayland helloworld (四)之窗口显示
+https://blog.csdn.net/goodboychina/article/details/26083813
+
+如何根据configure.ac和Makefile.am为开源代码产生当前平台的Makefile 
+https://www.cnblogs.com/lidabo/p/7269077.html
+对libdbus库函数使用的理解 
+https://www.cnblogs.com/wangshenyang/p/5781103.html
+源码包: efl (1.20.7-7) [universe] 
+https://packages.ubuntu.com/source/cosmic/efl
+gcc编译部分编译选项
+https://blog.csdn.net/a568478312/article/details/79195218
+wayland学习(3)－wayland通信机制(server端实现)
+https://blog.csdn.net/LK1993/article/details/79957866
+Wayland中的跨进程过程调用浅析
+https://blog.csdn.net/jinzhuojun/article/details/40264449
+
+https://wiki.tizen.org/Category:Graphics
+Linux DRM kernel
+https://blog.csdn.net/prike/article/details/79063867
