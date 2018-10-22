@@ -58,3 +58,8 @@ https://blog.csdn.net/jinzhuojun/article/details/40264449
 https://wiki.tizen.org/Category:Graphics
 Linux DRM kernel
 https://blog.csdn.net/prike/article/details/79063867
+
+
+test参考
+https://www.enlightenment.org/develop/legacy/program_guide/widgets_pg#folded_2
+https://developer.tizen.org/zh-hans/development/guides/native-application/user-interface/efl?langredirect=1
