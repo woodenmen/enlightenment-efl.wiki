@@ -65,3 +65,7 @@ https://www.enlightenment.org/develop/legacy/program_guide/widgets_pg#folded_2
 https://developer.tizen.org/zh-hans/development/guides/native-application/user-interface/efl?langredirect=1
 #、##、__VA_ARGS__和##__VA_ARGS__的作用
 https://blog.csdn.net/q2519008/article/details/80934815
+
+==========
+关闭Hervanta Compositor的显示功能
+stop display
