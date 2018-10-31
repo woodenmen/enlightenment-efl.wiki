@@ -1,0 +1,148 @@
+LOCAL_PATH := $(call my-dir)
+
+include $(CLEAR_VARS)
+
+LOCAL_MODULE := libefl_lz4
+
+LOCAL_SRC_FILES := \
+    lz4/lz4.c \
+    lz4/lz4hc.c
+
+LOCAL_C_INCLUDES := \
+    frameworks/uifw/efl/src/static_libs/lz4
+
+LOCAL_SHARED_LIBRARIES := \
+    liblog \
+    libcutils
+
+LOCAL_CFLAGS := \
+    -fexceptions
+
+LOCAL_MULTILIB := first
+
+include $(BUILD_STATIC_LIBRARY)
+
+
+include $(CLEAR_VARS)
+
+LOCAL_MODULE := libefl_lua
+
+LOCAL_SRC_FILES := \
+    lua/src/lapi.c \
+    lua/src/lcode.c \
+    lua/src/lctype.c \
+    lua/src/ldebug.c \
+    lua/src/ldo.c \
+    lua/src/ldump.c \
+    lua/src/lfunc.c \
+    lua/src/lgc.c \
+    lua/src/llex.c \
+    lua/src/lmem.c \
+    lua/src/lobject.c \
+    lua/src/lopcodes.c \
+    lua/src/lparser.c \
+    lua/src/lstate.c \
+    lua/src/lstring.c \
+    lua/src/ltable.c \
+    lua/src/ltm.c \
+    lua/src/lundump.c \
+    lua/src/lvm.c \
+    lua/src/lzio.c \
+    lua/src/lauxlib.c \
+    lua/src/lbaselib.c \
+    lua/src/lbitlib.c \
+    lua/src/lcorolib.c \
+    lua/src/ldblib.c \
+    lua/src/liolib.c \
+    lua/src/lmathlib.c \
+    lua/src/loslib.c \
+    lua/src/lstrlib.c \
+    lua/src/ltablib.c \
+    lua/src/loadlib.c \
+    lua/src/linit.c \
+    lua/src/lua.c \
+    lua/src/luac.c
+
+LOCAL_C_INCLUDES := \
+    frameworks/uifw/efl/src/static_libs/lua/src
+
+LOCAL_SHARED_LIBRARIES := \
+    liblog \
+    libcutils
+
+LOCAL_CFLAGS := \
+    -DLUA_COMPAT_MODULE \
+    -DLUA_COMPAT_ALL \
+    -fexceptions
+
+LOCAL_MULTILIB := first
+
+include $(BUILD_STATIC_LIBRARY)
+
+# fontconfig begin
+# fontconfig libirary
+include $(CLEAR_VARS)
+
+LOCAL_MODULE := libfontconfig
+
+LOCAL_SHARED_LIBRARIES := \
+    liblog \
+    libcutils
+
+LOCAL_MULTILIB := first
+
+LOCAL_SRC_FILES := \
+    fontconfig/src/fccharset.c \
+    fontconfig/src/fcformat.c \
+    fontconfig/src/fclist.c \
+    fontconfig/src/fcpat.c \
+    fontconfig/src/fcweight.c \
+    fontconfig/src/fcatomic.c \
+    fontconfig/src/fccompat.c \
+    fontconfig/src/fcfreetype.c \
+    fontconfig/src/fcmatch.c \
+    fontconfig/src/fcrange.c \
+    fontconfig/src/fcxml.c \
+    fontconfig/src/fcdbg.c \
+    fontconfig/src/fcfs.c \
+    fontconfig/src/fcmatrix.c \
+    fontconfig/src/fcserialize.c \
+    fontconfig/src/ftglue.c \
+    fontconfig/src/fccache.c \
+    fontconfig/src/fcdefault.c \
+    fontconfig/src/fcinit.c \
+    fontconfig/src/fcname.c \
+    fontconfig/src/fcstat.c \
+    fontconfig/src/fccfg.c \
+    fontconfig/src/fcdir.c \
+    fontconfig/src/fclang.c \
+    fontconfig/src/fcobjs.c \
+    fontconfig/src/fcstr.c \
+    fontconfig/src/fcarch.c \
+    fontconfig/src/fccharset.c \
+    fontconfig/src/fchash.c \
+    fontconfig/src/fcptrlist.c
+
+LOCAL_C_INCLUDES := $(LOCAL_PATH)/fontconfig \
+    $(LOCAL_PATH)/fontconfig/src \
+    external/e2fsprogs/lib
+
+
+LOCAL_SHARED_LIBRARIES:= libexpat libft2 libext2_uuid
+
+LOCAL_CFLAGS := \
+    -fexceptions \
+    -DHAVE_CONFIG_H
+
+#LOCAL_CFLAGS += -D_FORTIFY_SOURCE=2
+#LOCAL_CFLAGS += -Ofast -funroll-loops -flto
+
+include $(BUILD_STATIC_LIBRARY)
+
+# copy fonts.conf and fonts.dtd to etc/fontconfig/
+include $(CLEAR_VARS)
+$(shell mkdir -p $(TARGET_OUT)/etc/fontconfig)
+$(shell cp $(LOCAL_PATH)/fontconfig/fonts.conf $(TARGET_OUT)/etc/fontconfig)
+$(shell cp $(LOCAL_PATH)/fontconfig/fonts.dtd $(TARGET_OUT)/etc/fontconfig)
+
+# fontconfig end
