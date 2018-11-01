@@ -69,3 +69,6 @@ https://blog.csdn.net/q2519008/article/details/80934815
 ==========
 关闭Hervanta Compositor的显示功能
 stop display
+
+Android 图形系统之gralloc
+https://blog.csdn.net/tq08g2z/article/details/78053190?locationNum=8&fps=1
