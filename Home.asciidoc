@@ -94,3 +94,8 @@ https://www.cnblogs.com/tiantianbyconan/p/5013863.html
 
 C/C++：多进程使用dlopen、dlsym、dlclose装载动态库
 https://blog.csdn.net/test1280/article/details/78306795
+
+Flutter从配置安装到运行第一个app详解
+https://www.imooc.com/article/68309
+
+https://www.cnblogs.com/zqlxtt/p/4994637.html
