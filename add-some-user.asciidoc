@@ -1,0 +1,36 @@
+服务器增加用户
+需要先增加用户，然后加samba
+
+增加普通用户：
+sudo adduser newuser
+
+增加samba服务：
+sudo smbpasswd -a zhengjiemei
+sudo service smbd restart && sudo /etc/init.d/samba restart
+
+usermod -aG sudo zhengjiemei
+
+删除用户使用userdel -rf xxxx rf 表示正在使用的用户也可以强制删除，以及删除他相关的目录
+
+/etc/samba/sam.conf 文件需要增加
+[tongxuying]
+   comment = tongxuying
+   path = /home2/tongxuying/
+   browseable = yes
+   public = yes
+   guest ok = yes
+   read only = false
+   writeable = yes
+   create mask = 0644
+
+[zhengjiemei]
+   comment = zhengjiemei
+   path = /home2/zhengjiemei/
+   browseable = yes
+   public = yes
+   guest ok = yes
+   read only = false
+   writeable = yes
+   create mask = 0644
+   directory mask = 0755
+   write list = root, @sambashare
