@@ -79,3 +79,6 @@ https://blog.csdn.net/putiancaijunyu/article/details/78856852
 
 Flutter学习总结系列----第一章、Flutter基础全面详解
 https://www.jianshu.com/p/2c9867e737a1
+
+Flutter 官方 android stdio 配置说明
+https://flutter.io/setup-windows/#update-your-path
