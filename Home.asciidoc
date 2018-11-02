@@ -82,3 +82,9 @@ https://www.jianshu.com/p/2c9867e737a1
 
 Flutter 官方 android stdio 配置说明
 https://flutter.io/setup-windows/#update-your-path
+
+[Android6.0] 启动流程分析（从开机到第一个程序）
+https://blog.csdn.net/dearsq/article/details/53647871
+
+[Android]Android系统启动流程源码分析 
+https://www.cnblogs.com/tiantianbyconan/p/5013863.html
