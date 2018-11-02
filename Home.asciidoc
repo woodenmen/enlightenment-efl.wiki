@@ -73,6 +73,9 @@ stop display
 Android 图形系统之gralloc
 https://blog.csdn.net/tq08g2z/article/details/78053190?locationNum=8&fps=1
 
+Android gralloc 模块实例 
+https://www.cnblogs.com/winfu/p/6378929.html
+
 Android研究_Hardware Composer_1 HWC概述
 https://blog.csdn.net/putiancaijunyu/article/details/78856852
 
@@ -88,3 +91,6 @@ https://blog.csdn.net/dearsq/article/details/53647871
 
 [Android]Android系统启动流程源码分析 
 https://www.cnblogs.com/tiantianbyconan/p/5013863.html
+
+C/C++：多进程使用dlopen、dlsym、dlclose装载动态库
+https://blog.csdn.net/test1280/article/details/78306795
