@@ -99,3 +99,6 @@ Flutter从配置安装到运行第一个app详解
 https://www.imooc.com/article/68309
 
 https://www.cnblogs.com/zqlxtt/p/4994637.html
+
+Android硬件抽象层（HAL）概要介绍和学习计划
+https://blog.csdn.net/luoshengyang/article/details/6567257
